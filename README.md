@@ -87,20 +87,7 @@ VITE_DEMO_HELP=true
 
 ---
 
-## 🧪 Test Phone Numbers & Evaluator Guide
 
-For testing without incurring SMS charges, configure Supabase Test Phone Numbers:
-
-| Role | Test Phone Number | Default OTP | Notes |
-|---|---|---|---|
-| **Customer / Builder** | `+91 98765 43210` | `123456` | Logs directly into Customer view |
-| **Kaarigar / Worker** | `+91 98111 22233` | `123456` | Logs directly into Kaarigar partner view |
-| **Platform Admin** | Any verified user with `is_admin = true` | `123456` | Accesses `#/admin` verification queue |
-
-To grant Admin access to an account, run in Supabase SQL Editor:
-```sql
-update public.profiles set is_admin = true where phone = '+919876543210';
-```
 
 ---
 
