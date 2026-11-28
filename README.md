@@ -4,7 +4,6 @@
 ### *Kaam Milega. Samman Milega.*
 **Bharat ka Nirmaan, Nahi Rukega.**
 
-A direct, fair marketplace connecting India's construction workers (*Kaarigars*) directly with households and builders — zero thekedar commission, verified trust scores, live GPS dispatch, digital escrow, photo proofs, and offline-first project management.
 
 <br />
 
