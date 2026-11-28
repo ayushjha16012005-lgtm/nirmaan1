@@ -7,7 +7,6 @@
 
 <br />
 
-[![CI Pipeline](https://github.com/ayushjha/nirmaan1/actions/workflows/ci.yml/badge.svg)](https://github.com/ayushjha/nirmaan1/actions/workflows/ci.yml)
 [![Live Production App](https://img.shields.io/badge/Production-Live%20App-E8621A?style=flat&logo=vercel)](https://nirmaan-m.vercel.app/)
 
 </div>
